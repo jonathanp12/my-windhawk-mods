@@ -39,4 +39,4 @@ body:
     id: screenshot
     attributes:
       label: Screenshot
-      description: Drag an image here.
+      description: Paste, drag or attach an image or a short video.
