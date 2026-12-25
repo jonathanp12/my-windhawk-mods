@@ -1,0 +1,42 @@
+name: Quick Launch bug
+description: Something wrong with Quick Launch for Windows 11
+title: "[Quick Launch] "
+labels: ["quick-launch", "bug"]
+body:
+  - type: input
+    id: version
+    attributes:
+      label: Mod version
+      placeholder: "1.1.0"
+    validations:
+      required: true
+  - type: input
+    id: windows
+    attributes:
+      label: Windows version and build
+      description: Settings › System › About, such as 26H2 (26300.10251).
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: What happened
+      description: The steps, what you expected and what you saw.
+    validations:
+      required: true
+  - type: textarea
+    id: settings
+    attributes:
+      label: Settings you changed
+      description: Such as Position, Item names or Grippers. Other taskbar mods you use, too.
+  - type: textarea
+    id: log
+    attributes:
+      label: Log
+      description: In Windhawk, the mod's Advanced tab, with logging enabled.
+      render: text
+  - type: textarea
+    id: screenshot
+    attributes:
+      label: Screenshot
+      description: Drag an image here.
