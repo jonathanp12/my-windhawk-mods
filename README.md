@@ -9,7 +9,7 @@ from Windhawk.
 
 | Mod | Description |
 |---|---|
-| [Quick Launch for Windows 11](mods/quick-launch.wh.cpp) | Brings the classic Quick Launch bar of Windows 98 and XP back to the Windows 11 taskbar, with optional extras and customizations. |
+| [Quick Launch for Windows 11](mods/quick-launch.wh.cpp) | Brings the classic Quick Launch bar of Windows 98 and XP back to the Windows 11 taskbar, with many optional extras and customizations. |
 
 Screenshots used by the mods' READMEs are in [screenshots](screenshots), one
 folder per mod id.
